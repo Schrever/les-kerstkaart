@@ -144,6 +144,12 @@ function tree(centerpoint1, centerpoint2) {
     tringle(centerpoint1,centerpoint2-300, 130, 85);
 }
 
+function text(){
+    g.font = "bold italic 50px Arial";
+    g.fillStyle = "Red";
+    g.fillText("Merry Christmas", 200, 200);
+}
+
 BG();
 Floor();
 Floor1();
@@ -154,6 +160,7 @@ tree(570, 525);
 tree(790, 530);
 snowman();
 snowflakes();
+text();
 
 
 
